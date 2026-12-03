@@ -59,7 +59,12 @@
     "--git-decoration-renamed": "#137069",
     "--git-decoration-untracked": "#137069",
     "--git-decoration-copied": "#145f96",
-    "--git-decoration-ignored": "#8a856e"
+    "--git-decoration-ignored": "#8a856e",
+    "--chart-1": "#17679c",
+    "--chart-2": "#137069",
+    "--chart-3": "#566600",
+    "--chart-4": "#7d5c00",
+    "--chart-5": "#a8205f"
   },
   "tokenColors": [
     {
