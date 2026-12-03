@@ -1,0 +1,34 @@
+{
+  "manifestVersion": 2,
+  "id": "solarized-plus",
+  "publisher": "tiagodanin",
+  "name": "Solarized Plus",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "Solarized Light for Orca with softer borders and higher-contrast text, in the app, editor and terminal.",
+  "license": "MIT",
+  "author": {
+    "name": "Tiago Danin"
+  },
+  "engines": {
+    "orca": ">=1.4.245"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "solarized-plus-light",
+        "title": "Solarized Plus Light",
+        "path": "themes/solarized-plus-light.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "solarized-plus-light",
+        "title": "Solarized Plus Light",
+        "path": "terminal/solarized-plus-light.json"
+      }
+    ]
+  },
+  "capabilities": [],
+  "repository": "https://github.com/TiagoDanin/orca-solarized-plus"
+}
