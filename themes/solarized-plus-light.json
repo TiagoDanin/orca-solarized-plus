@@ -272,6 +272,100 @@
       "settings": {
         "foreground": "#cc2d2a"
       }
+    },
+    {
+      "name": "Inserted markup",
+      "scope": [
+        "markup.inserted"
+      ],
+      "settings": {
+        "foreground": "#6f8000"
+      }
+    },
+    {
+      "name": "Changed markup",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "#9a7400"
+      }
+    },
+    {
+      "name": "Deleted markup",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "#cc2d2a"
+      }
+    },
+    {
+      "name": "This and self",
+      "scope": [
+        "variable.language.this",
+        "variable.language.self"
+      ],
+      "settings": {
+        "foreground": "#5c61b0",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "name": "Function parameters",
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#bd4313"
+      }
+    },
+    {
+      "name": "Template expression punctuation",
+      "scope": [
+        "punctuation.definition.template-expression"
+      ],
+      "settings": {
+        "foreground": "#cc2d2a"
+      }
+    },
+    {
+      "name": "CSS selectors",
+      "scope": [
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css"
+      ],
+      "settings": {
+        "foreground": "#1f78b4"
+      }
+    },
+    {
+      "name": "Markdown lists",
+      "scope": [
+        "punctuation.definition.list.begin.markdown",
+        "beginning.punctuation.definition.list.markdown"
+      ],
+      "settings": {
+        "foreground": "#bd4313"
+      }
+    },
+    {
+      "name": "Diff headers",
+      "scope": [
+        "meta.diff.header"
+      ],
+      "settings": {
+        "foreground": "#1f78b4"
+      }
+    },
+    {
+      "name": "Diff ranges",
+      "scope": [
+        "meta.diff.range"
+      ],
+      "settings": {
+        "foreground": "#5c61b0"
+      }
     }
   ]
 }
