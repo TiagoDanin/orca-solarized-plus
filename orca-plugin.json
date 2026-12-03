@@ -1,4 +1,5 @@
 {
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
   "manifestVersion": 2,
   "id": "solarized-plus",
   "publisher": "tiagodanin",
@@ -6,9 +7,17 @@
   "version": "1.0.0",
   "execution": "data",
   "description": "Solarized Light for Orca with softer borders and higher-contrast text, in the app, editor and terminal.",
-  "license": "MIT",
   "author": {
-    "name": "Tiago Danin"
+    "name": "Tiago Danin",
+    "url": "https://github.com/TiagoDanin"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/TiagoDanin/orca-solarized-plus",
+  "homepage": "https://github.com/TiagoDanin/orca-solarized-plus",
+  "icon": "assets/icon.png",
+  "cover": {
+    "path": "assets/cover.webp",
+    "alt": "Illustration of Solarized Plus Light: a cream sidebar, a terminal with colored output and the 16 ANSI colors as swatches"
   },
   "engines": {
     "orca": ">=1.4.245"
@@ -29,6 +38,5 @@
       }
     ]
   },
-  "capabilities": [],
-  "repository": "https://github.com/TiagoDanin/orca-solarized-plus"
+  "capabilities": []
 }
